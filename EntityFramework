@@ -1,0 +1,19 @@
+1. What is ADO.NET?
+
+ADO.NET is the traditional way of interacting with databases in .NET applications (desktop or web).
+
+It requires manual coding:
+Opening connections
+Executing SQL queries
+Mapping data from DataReader/DataSet to objects
+
+Powerful but time-consuming and error-prone.
+
+2. Entity Framework (EF):
+A Microsoft-supported open-source ORM (Object-Relational Mapper) for .NET applications.
+It is a set of utilities and mechanisms that works towards optimizing data-driven applications.
+
+Development approaches:
+* Database First: Good approach if there is a database present. 
+* Model First: Good approach if no database and model classes exist. 
+* Code First: Good approach if the domain classes are available. 
